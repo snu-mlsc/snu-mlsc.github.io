@@ -19,16 +19,16 @@
 - **팔레트**: Crisp White + Deep Teal. `src/styles/global.css` 의 `:root` 만 만지면 전체 반영.
 - **KaTeX 수식 렌더링** — `<Equation />` 컴포넌트 (아래 "수식 작성법").
 - **멤버 사진** 3:4 세로 직사각형, `object-position: top center`.
-- **Publications 67편** — youngjoonhong.com/contact (Wix URL 매핑 오류로
+- **Publications 69편** — youngjoonhong.com/contact (Wix URL 매핑 오류로
   Publication 페이지가 /contact 에 있음) 기준 동기화. 2012~2026.
   2026-10-05 에 NeurIPS 2026 3편 추가 (Risk-Sensitive Deep Optimal Stopping /
   Neural Quantum Spectral Operator Learning / PDE-PFN) — 아직 링크 없음, highlight 아님.
-  topic 필터 칩(15개 + All, 자동 생성) 있음. Finance 토픽: 금융 논문 3편.
+  topic 필터 칩(15개 + All, 자동 생성) 있음. Finance 토픽: 금융 논문 4편. 2026-12-09 CMAME(context–query PDE)·ICAIF 2026(Stress Scenarios) 추가 — 링크 없음.
 - **논문 링크** arXiv/OpenReview/publisher URL 대부분 반영.
   링크 없는 것: Spectral coefficient learning (EAAI 2026), NeurIPS 2026 3편.
 - **홈페이지 리디자인** — hero 배경 사진(`public/hero-bg.jpg`) + 스크롤 시 텍스트
-  sticky, 슬로건 섹션, 뉴스 카드 4개 그리드, 홈 섹션 이름 "Published work"
-  (highlight: true 논문만 표시).
+  sticky, 슬로건 섹션, 뉴스 카드 4개 그리드, 홈 섹션 이름 "Recent publications"
+  (2026-12-09 부터 최신 6편 자동 표시, highlight 안 씀. 같은 연도는 yml 순서).
 - **People** — Visiting students 섹션 추가 (Qunzhi Jin). 그룹 사진 자리:
   `public/lab-photo.jpg` (.jpeg / .png) 넣으면 자동 표시.
 - **석박통합과정 반영** — role `mspd` 추가. People 페이지는 "Graduate students" 한 섹션에

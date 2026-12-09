@@ -1,7 +1,8 @@
-# 논문 목록. youngjoonhong.com 의 Publication 페이지와 동기화 (총 67편).
+# 논문 목록. youngjoonhong.com 의 Publication 페이지와 동기화 (총 69편).
 #
 # 새 논문은 아무 데나 붙여도 돼 — 연도 기준 정렬은 사이트가 알아서 해.
-# highlight: true 인 것만 첫 화면 "Selected work" 에 올라가.
+# 첫 화면 "Recent publications" 는 최신 6편 자동 (같은 연도면 이 파일에서 위에 있는 순서).
+# highlight 필드는 지금 첫 화면에서 안 씀 (예전 방식, 남겨둠).
 # authors 이름이 members.yml 의 name 과 정확히 같으면 굵게 표시돼.
 #   (지금은 홈페이지 표기 그대로 "Y. Hong" 식 약자야. 전체 이름으로 풀어 쓰면 굵어져.)
 # paper / arxiv / doi / code 에 주소를 넣으면 링크 버튼이 생겨.
@@ -106,12 +107,26 @@
   doi: https://doi.org/10.1016/j.neucom.2026.134500
 
 - title: Physics-informed neural networks for the fully coupled electrochemical-thermal pseudo-2D model of lithium-ion batteries
-  authors: [D.-C. Lee, et al.]
+  authors: [D.-C. Lee, M.-S. Lee, Y. Hong, J. Oh, K.-W. Lee, S. Park]
   venue: Journal of Energy Storage
   year: 2026
   type: journal
   topics: [Physics-informed ML, Applications]
   paper: https://www.sciencedirect.com/science/article/pii/S2352152X26036583
+
+- title: Prior-data fitted context–query learning for PDE inference from irregular observations
+  authors: [J. Park, C. Song, K. Lee, M. Choi, N. Park, Y. Hong]
+  venue: Computer Methods in Applied Mechanics and Engineering
+  year: 2026
+  type: journal
+  topics: [Scientific machine learning, Operator learning]
+
+- title: Generating Stress Scenarios at Prescribed Severities
+  authors: [Y. Jeong, J. Kang, Y. Hong]
+  venue: ACM International Conference on AI in Finance (ICAIF)
+  year: 2026
+  type: conference
+  topics: [Finance, Generative models]
 
 # ─────────────────────────── 2025 ───────────────────────────
 

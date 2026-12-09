@@ -17,9 +17,10 @@ const heroBg = heroBgCandidates.find((f) => fs.existsSync(`public/${f}`));
 const areas = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
 const members = await getCollection('members');
 const labNames = members.map((m) => m.data.name);
+// 첫 화면: 최신 논문 6편 (같은 연도 안에서는 publications.yml 에 적힌 순서 = 위쪽이 최신)
 const pubs = (await getCollection('publications'))
-  .filter((p) => p.data.highlight)
-  .sort((a, b) => b.data.year - a.data.year);
+  .sort((a, b) => b.data.year - a.data.year)
+  .slice(0, 6);
 const news = (await getCollection('news'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 4);
@@ -89,7 +90,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: '2-digit', month: 
   <hr class="rule" />
 
   <section class="section wrap">
-    <p class="eyebrow">Published work</p>
+    <p class="eyebrow">Recent publications</p>
     <div class="pubs">
       {pubs.map((p) => <PubItem pub={p.data} labNames={labNames} />)}
     </div>
