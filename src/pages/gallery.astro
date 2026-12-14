@@ -28,7 +28,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: '2-digit', month: 
         </div>
         <div class:list={["photos", { single: e.data.photos.length === 1 }]}>
           {e.data.photos.map((p) => (
-            <a href={`/gallery/${p}`}><img src={`/gallery/${p}`} alt={e.data.title} loading="lazy" /></a>
+            <a href={`/gallery/${p}`} class:list={{ wide: e.data.wide.includes(p) }}><img src={`/gallery/${p}`} alt={e.data.title} loading="lazy" /></a>
           ))}
         </div>
       </article>
@@ -51,6 +51,9 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: '2-digit', month: 
   .photos a { display: block; aspect-ratio: 1; overflow: hidden; border: 1px solid var(--rule); background: var(--rule); }
   .photos img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s; }
   .photos a:hover img { transform: scale(1.03); }
+  /* wide: 가로로 긴 사진은 2칸 차지 (뉴스 .md 의 wide 필드). 1열 화면에선 해제 */
+  .photos a.wide { grid-column: span 2; aspect-ratio: 2 / 1; }
+  @media (max-width: 36rem) { .photos a.wide { grid-column: auto; aspect-ratio: auto; } }
   /* 사진 한 장짜리 이벤트는 자르지 않고 원래 비율로 */
   .photos.single { grid-template-columns: 1fr; }
   .photos.single a { aspect-ratio: auto; }

@@ -69,6 +69,7 @@ const news = defineCollection({
     summary: z.string().optional(),
     link: z.string().url().optional(),
     photos: z.array(z.string()).default([]), // public/gallery/ 안의 파일명. 있으면 Gallery 페이지에 모임
+    wide: z.array(z.string()).default([]), // photos 중 Gallery 에서 가로 2칸 차지할 사진 (가로로 긴 사진용)
   }),
 });
 
